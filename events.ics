@@ -8,32 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:222225942@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
-DTSTART:20260625T013000Z
-DTEND:20260625T033000Z
-SUMMARY:Español - ALTAR
-DESCRIPTION:Prayer and Worship for the Hispanic community. \n(Only on the l
- ast Wednesday of the month)\n\nhttps://radiantcentralcoast.churchcenter.co
- m/calendar/event/222225942
-LOCATION:675 W. Grand Ave\, Grover Beach\, CA 93443
-URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225942
-END:VEVENT
-BEGIN:VEVENT
-UID:222228576@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
-DTSTART:20260625T013000Z
-DTEND:20260625T033000Z
-SUMMARY:Español - Table (Nipomo/ Santa Maria)
-DESCRIPTION:Español Table group hosted in Nipomo and Santa Maria (not at t
- he Church building).\n\nhttps://radiantcentralcoast.churchcenter.com/calen
- dar/event/222228576
-LOCATION:
-URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228576
-END:VEVENT
-BEGIN:VEVENT
 UID:224303503@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260626T013000Z
 DTEND:20260626T030000Z
 SUMMARY:Contend for the Coast
@@ -44,7 +20,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/224303503
 END:VEVENT
 BEGIN:VEVENT
 UID:222226159@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260626T013000Z
 DTEND:20260626T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -57,7 +33,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226159
 END:VEVENT
 BEGIN:VEVENT
 UID:200191847@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260626T143000Z
 DTEND:20260626T153000Z
 SUMMARY:Men's Bible Study
@@ -70,7 +46,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191847
 END:VEVENT
 BEGIN:VEVENT
 UID:200190644@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260628T163000Z
 DTEND:20260628T183000Z
 SUMMARY:Sunday Gathering
@@ -83,7 +59,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190644
 END:VEVENT
 BEGIN:VEVENT
 UID:200273004@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260629T140000Z
 DTEND:20260629T150000Z
 SUMMARY:Altar
@@ -94,7 +70,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273004
 END:VEVENT
 BEGIN:VEVENT
 UID:200273216@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260630T160000Z
 DTEND:20260630T170000Z
 SUMMARY:Altar
@@ -105,7 +81,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273216
 END:VEVENT
 BEGIN:VEVENT
 UID:200272325@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260701T190000Z
 DTEND:20260701T200000Z
 SUMMARY:Altar
@@ -116,7 +92,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272325
 END:VEVENT
 BEGIN:VEVENT
 UID:222228577@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260702T013000Z
 DTEND:20260702T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -128,7 +104,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228577
 END:VEVENT
 BEGIN:VEVENT
 UID:222226160@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260703T013000Z
 DTEND:20260703T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -141,7 +117,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226160
 END:VEVENT
 BEGIN:VEVENT
 UID:200191848@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260703T143000Z
 DTEND:20260703T153000Z
 SUMMARY:Men's Bible Study
@@ -154,7 +130,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191848
 END:VEVENT
 BEGIN:VEVENT
 UID:200190645@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260705T163000Z
 DTEND:20260705T183000Z
 SUMMARY:Sunday Gathering
@@ -167,7 +143,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190645
 END:VEVENT
 BEGIN:VEVENT
 UID:200273005@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260706T140000Z
 DTEND:20260706T150000Z
 SUMMARY:Altar
@@ -178,7 +154,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273005
 END:VEVENT
 BEGIN:VEVENT
 UID:200273217@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260707T160000Z
 DTEND:20260707T170000Z
 SUMMARY:Altar
@@ -189,7 +165,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273217
 END:VEVENT
 BEGIN:VEVENT
 UID:200272326@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260708T190000Z
 DTEND:20260708T200000Z
 SUMMARY:Altar
@@ -200,7 +176,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272326
 END:VEVENT
 BEGIN:VEVENT
 UID:224640585@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260709T003000Z
 DTEND:20260709T023000Z
 SUMMARY:Girls Game Night
@@ -211,7 +187,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/224640585
 END:VEVENT
 BEGIN:VEVENT
 UID:222228578@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260709T013000Z
 DTEND:20260709T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -223,7 +199,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228578
 END:VEVENT
 BEGIN:VEVENT
 UID:222226161@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260710T013000Z
 DTEND:20260710T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -236,7 +212,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226161
 END:VEVENT
 BEGIN:VEVENT
 UID:200191849@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260710T143000Z
 DTEND:20260710T153000Z
 SUMMARY:Men's Bible Study
@@ -249,7 +225,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191849
 END:VEVENT
 BEGIN:VEVENT
 UID:200190646@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260712T163000Z
 DTEND:20260712T183000Z
 SUMMARY:Sunday Gathering
@@ -262,7 +238,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190646
 END:VEVENT
 BEGIN:VEVENT
 UID:200273006@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260713T140000Z
 DTEND:20260713T150000Z
 SUMMARY:Altar
@@ -273,7 +249,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273006
 END:VEVENT
 BEGIN:VEVENT
 UID:200273218@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260714T160000Z
 DTEND:20260714T170000Z
 SUMMARY:Altar
@@ -284,7 +260,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273218
 END:VEVENT
 BEGIN:VEVENT
 UID:200272327@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260715T190000Z
 DTEND:20260715T200000Z
 SUMMARY:Altar
@@ -295,7 +271,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272327
 END:VEVENT
 BEGIN:VEVENT
 UID:222228579@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260716T013000Z
 DTEND:20260716T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -307,7 +283,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228579
 END:VEVENT
 BEGIN:VEVENT
 UID:227396418@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260717T013000Z
 DTEND:20260717T033000Z
 SUMMARY:Contend for the Coast
@@ -318,7 +294,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/227396418
 END:VEVENT
 BEGIN:VEVENT
 UID:222226162@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260717T013000Z
 DTEND:20260717T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -331,7 +307,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226162
 END:VEVENT
 BEGIN:VEVENT
 UID:200191850@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260717T143000Z
 DTEND:20260717T153000Z
 SUMMARY:Men's Bible Study
@@ -344,7 +320,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191850
 END:VEVENT
 BEGIN:VEVENT
 UID:228279503@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260718T160000Z
 DTEND:20260718T173000Z
 SUMMARY:Men's Breakfast
@@ -356,7 +332,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/228279503
 END:VEVENT
 BEGIN:VEVENT
 UID:200190647@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260719T163000Z
 DTEND:20260719T183000Z
 SUMMARY:Sunday Gathering
@@ -369,7 +345,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190647
 END:VEVENT
 BEGIN:VEVENT
 UID:200273007@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260720T140000Z
 DTEND:20260720T150000Z
 SUMMARY:Altar
@@ -380,7 +356,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273007
 END:VEVENT
 BEGIN:VEVENT
 UID:200272328@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260722T190000Z
 DTEND:20260722T200000Z
 SUMMARY:Altar
@@ -391,7 +367,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272328
 END:VEVENT
 BEGIN:VEVENT
 UID:222228580@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260723T013000Z
 DTEND:20260723T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -403,7 +379,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228580
 END:VEVENT
 BEGIN:VEVENT
 UID:222226163@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260724T013000Z
 DTEND:20260724T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -416,7 +392,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226163
 END:VEVENT
 BEGIN:VEVENT
 UID:200191851@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260724T143000Z
 DTEND:20260724T153000Z
 SUMMARY:Men's Bible Study
@@ -429,7 +405,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191851
 END:VEVENT
 BEGIN:VEVENT
 UID:200190648@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260726T163000Z
 DTEND:20260726T183000Z
 SUMMARY:Sunday Gathering
@@ -442,7 +418,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190648
 END:VEVENT
 BEGIN:VEVENT
 UID:200273008@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260727T140000Z
 DTEND:20260727T150000Z
 SUMMARY:Altar
@@ -453,7 +429,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273008
 END:VEVENT
 BEGIN:VEVENT
 UID:200272329@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260729T190000Z
 DTEND:20260729T200000Z
 SUMMARY:Altar
@@ -464,7 +440,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272329
 END:VEVENT
 BEGIN:VEVENT
 UID:222225943@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260730T013000Z
 DTEND:20260730T033000Z
 SUMMARY:Español - ALTAR
@@ -476,7 +452,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225943
 END:VEVENT
 BEGIN:VEVENT
 UID:222228581@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260730T013000Z
 DTEND:20260730T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -488,7 +464,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228581
 END:VEVENT
 BEGIN:VEVENT
 UID:222226164@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260731T013000Z
 DTEND:20260731T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -501,7 +477,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226164
 END:VEVENT
 BEGIN:VEVENT
 UID:200191852@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260731T143000Z
 DTEND:20260731T153000Z
 SUMMARY:Men's Bible Study
@@ -514,7 +490,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191852
 END:VEVENT
 BEGIN:VEVENT
 UID:200190649@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260802T163000Z
 DTEND:20260802T183000Z
 SUMMARY:Sunday Gathering
@@ -527,7 +503,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190649
 END:VEVENT
 BEGIN:VEVENT
 UID:200273009@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260803T140000Z
 DTEND:20260803T150000Z
 SUMMARY:Altar
@@ -538,7 +514,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273009
 END:VEVENT
 BEGIN:VEVENT
 UID:200272330@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260805T190000Z
 DTEND:20260805T200000Z
 SUMMARY:Altar
@@ -549,7 +525,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272330
 END:VEVENT
 BEGIN:VEVENT
 UID:222228582@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260806T013000Z
 DTEND:20260806T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -561,7 +537,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228582
 END:VEVENT
 BEGIN:VEVENT
 UID:222226165@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260807T013000Z
 DTEND:20260807T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -574,7 +550,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226165
 END:VEVENT
 BEGIN:VEVENT
 UID:200191853@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260807T143000Z
 DTEND:20260807T153000Z
 SUMMARY:Men's Bible Study
@@ -587,7 +563,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191853
 END:VEVENT
 BEGIN:VEVENT
 UID:200190650@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260809T163000Z
 DTEND:20260809T183000Z
 SUMMARY:Sunday Gathering
@@ -600,7 +576,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190650
 END:VEVENT
 BEGIN:VEVENT
 UID:200273010@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260810T140000Z
 DTEND:20260810T150000Z
 SUMMARY:Altar
@@ -611,7 +587,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273010
 END:VEVENT
 BEGIN:VEVENT
 UID:200272331@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260812T190000Z
 DTEND:20260812T200000Z
 SUMMARY:Altar
@@ -622,7 +598,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272331
 END:VEVENT
 BEGIN:VEVENT
 UID:222228583@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260813T013000Z
 DTEND:20260813T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -634,7 +610,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228583
 END:VEVENT
 BEGIN:VEVENT
 UID:222226166@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260814T013000Z
 DTEND:20260814T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -647,7 +623,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226166
 END:VEVENT
 BEGIN:VEVENT
 UID:200191854@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260814T143000Z
 DTEND:20260814T153000Z
 SUMMARY:Men's Bible Study
@@ -660,7 +636,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191854
 END:VEVENT
 BEGIN:VEVENT
 UID:200190651@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260816T163000Z
 DTEND:20260816T183000Z
 SUMMARY:Sunday Gathering
@@ -673,7 +649,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190651
 END:VEVENT
 BEGIN:VEVENT
 UID:229210467@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260817T003000Z
 DTEND:20260817T023000Z
 SUMMARY:New Member's Dinner
@@ -687,7 +663,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/229210467
 END:VEVENT
 BEGIN:VEVENT
 UID:200273011@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260817T140000Z
 DTEND:20260817T150000Z
 SUMMARY:Altar
@@ -698,7 +674,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273011
 END:VEVENT
 BEGIN:VEVENT
 UID:200272332@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260819T190000Z
 DTEND:20260819T200000Z
 SUMMARY:Altar
@@ -709,7 +685,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272332
 END:VEVENT
 BEGIN:VEVENT
 UID:222228584@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260820T013000Z
 DTEND:20260820T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -721,7 +697,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228584
 END:VEVENT
 BEGIN:VEVENT
 UID:222226167@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260821T013000Z
 DTEND:20260821T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -734,7 +710,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226167
 END:VEVENT
 BEGIN:VEVENT
 UID:200191855@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260821T143000Z
 DTEND:20260821T153000Z
 SUMMARY:Men's Bible Study
@@ -747,7 +723,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191855
 END:VEVENT
 BEGIN:VEVENT
 UID:200190652@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260823T163000Z
 DTEND:20260823T183000Z
 SUMMARY:Sunday Gathering
@@ -760,7 +736,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190652
 END:VEVENT
 BEGIN:VEVENT
 UID:200273012@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260824T140000Z
 DTEND:20260824T150000Z
 SUMMARY:Altar
@@ -771,7 +747,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273012
 END:VEVENT
 BEGIN:VEVENT
 UID:200272333@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260826T190000Z
 DTEND:20260826T200000Z
 SUMMARY:Altar
@@ -782,7 +758,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272333
 END:VEVENT
 BEGIN:VEVENT
 UID:222225944@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260827T013000Z
 DTEND:20260827T033000Z
 SUMMARY:Español - ALTAR
@@ -794,7 +770,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225944
 END:VEVENT
 BEGIN:VEVENT
 UID:222228585@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260827T013000Z
 DTEND:20260827T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -806,7 +782,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228585
 END:VEVENT
 BEGIN:VEVENT
 UID:222226168@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260828T013000Z
 DTEND:20260828T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -819,7 +795,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226168
 END:VEVENT
 BEGIN:VEVENT
 UID:200191856@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260828T143000Z
 DTEND:20260828T153000Z
 SUMMARY:Men's Bible Study
@@ -832,7 +808,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191856
 END:VEVENT
 BEGIN:VEVENT
 UID:232430917@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260829T160000Z
 DTEND:20260829T173000Z
 SUMMARY:Men's Breakfast
@@ -843,7 +819,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/232430917
 END:VEVENT
 BEGIN:VEVENT
 UID:200190653@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260830T163000Z
 DTEND:20260830T183000Z
 SUMMARY:Sunday Gathering
@@ -856,7 +832,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190653
 END:VEVENT
 BEGIN:VEVENT
 UID:200273013@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260831T140000Z
 DTEND:20260831T150000Z
 SUMMARY:Altar
@@ -867,7 +843,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273013
 END:VEVENT
 BEGIN:VEVENT
 UID:200272334@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260902T190000Z
 DTEND:20260902T200000Z
 SUMMARY:Altar
@@ -878,7 +854,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272334
 END:VEVENT
 BEGIN:VEVENT
 UID:222228586@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260903T013000Z
 DTEND:20260903T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -890,7 +866,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228586
 END:VEVENT
 BEGIN:VEVENT
 UID:222226169@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260904T013000Z
 DTEND:20260904T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -903,7 +879,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226169
 END:VEVENT
 BEGIN:VEVENT
 UID:200191857@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260904T143000Z
 DTEND:20260904T153000Z
 SUMMARY:Men's Bible Study
@@ -916,7 +892,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191857
 END:VEVENT
 BEGIN:VEVENT
 UID:200190654@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260906T163000Z
 DTEND:20260906T183000Z
 SUMMARY:Sunday Gathering
@@ -929,7 +905,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190654
 END:VEVENT
 BEGIN:VEVENT
 UID:200273014@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260907T140000Z
 DTEND:20260907T150000Z
 SUMMARY:Altar
@@ -940,7 +916,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273014
 END:VEVENT
 BEGIN:VEVENT
 UID:200272335@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260909T190000Z
 DTEND:20260909T200000Z
 SUMMARY:Altar
@@ -951,7 +927,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272335
 END:VEVENT
 BEGIN:VEVENT
 UID:222228587@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260910T013000Z
 DTEND:20260910T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -963,7 +939,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228587
 END:VEVENT
 BEGIN:VEVENT
 UID:222226170@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260911T013000Z
 DTEND:20260911T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -976,7 +952,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226170
 END:VEVENT
 BEGIN:VEVENT
 UID:200191858@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260911T143000Z
 DTEND:20260911T153000Z
 SUMMARY:Men's Bible Study
@@ -989,7 +965,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191858
 END:VEVENT
 BEGIN:VEVENT
 UID:200190655@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260913T163000Z
 DTEND:20260913T183000Z
 SUMMARY:Sunday Gathering
@@ -1002,7 +978,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190655
 END:VEVENT
 BEGIN:VEVENT
 UID:200273015@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260914T140000Z
 DTEND:20260914T150000Z
 SUMMARY:Altar
@@ -1013,7 +989,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273015
 END:VEVENT
 BEGIN:VEVENT
 UID:200272336@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260916T190000Z
 DTEND:20260916T200000Z
 SUMMARY:Altar
@@ -1024,7 +1000,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272336
 END:VEVENT
 BEGIN:VEVENT
 UID:222228588@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260917T013000Z
 DTEND:20260917T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1036,7 +1012,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228588
 END:VEVENT
 BEGIN:VEVENT
 UID:222226171@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260918T013000Z
 DTEND:20260918T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1049,7 +1025,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226171
 END:VEVENT
 BEGIN:VEVENT
 UID:200191859@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260918T143000Z
 DTEND:20260918T153000Z
 SUMMARY:Men's Bible Study
@@ -1062,7 +1038,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191859
 END:VEVENT
 BEGIN:VEVENT
 UID:200190656@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260920T163000Z
 DTEND:20260920T183000Z
 SUMMARY:Sunday Gathering
@@ -1075,7 +1051,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190656
 END:VEVENT
 BEGIN:VEVENT
 UID:200273016@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260921T140000Z
 DTEND:20260921T150000Z
 SUMMARY:Altar
@@ -1086,7 +1062,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273016
 END:VEVENT
 BEGIN:VEVENT
 UID:200272337@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260923T190000Z
 DTEND:20260923T200000Z
 SUMMARY:Altar
@@ -1097,7 +1073,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272337
 END:VEVENT
 BEGIN:VEVENT
 UID:222228589@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260924T013000Z
 DTEND:20260924T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1109,7 +1085,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228589
 END:VEVENT
 BEGIN:VEVENT
 UID:222226172@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260925T013000Z
 DTEND:20260925T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1122,7 +1098,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226172
 END:VEVENT
 BEGIN:VEVENT
 UID:200191860@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260925T143000Z
 DTEND:20260925T153000Z
 SUMMARY:Men's Bible Study
@@ -1135,7 +1111,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191860
 END:VEVENT
 BEGIN:VEVENT
 UID:200190657@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260927T163000Z
 DTEND:20260927T183000Z
 SUMMARY:Sunday Gathering
@@ -1148,7 +1124,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190657
 END:VEVENT
 BEGIN:VEVENT
 UID:200273017@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260928T140000Z
 DTEND:20260928T150000Z
 SUMMARY:Altar
@@ -1159,7 +1135,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273017
 END:VEVENT
 BEGIN:VEVENT
 UID:200272338@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20260930T190000Z
 DTEND:20260930T200000Z
 SUMMARY:Altar
@@ -1170,7 +1146,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272338
 END:VEVENT
 BEGIN:VEVENT
 UID:222225945@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261001T013000Z
 DTEND:20261001T033000Z
 SUMMARY:Español - ALTAR
@@ -1182,7 +1158,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225945
 END:VEVENT
 BEGIN:VEVENT
 UID:222228590@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261001T013000Z
 DTEND:20261001T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1194,7 +1170,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228590
 END:VEVENT
 BEGIN:VEVENT
 UID:222226173@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261002T013000Z
 DTEND:20261002T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1207,7 +1183,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226173
 END:VEVENT
 BEGIN:VEVENT
 UID:200191861@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261002T143000Z
 DTEND:20261002T153000Z
 SUMMARY:Men's Bible Study
@@ -1220,7 +1196,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191861
 END:VEVENT
 BEGIN:VEVENT
 UID:200190658@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261004T163000Z
 DTEND:20261004T183000Z
 SUMMARY:Sunday Gathering
@@ -1233,7 +1209,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190658
 END:VEVENT
 BEGIN:VEVENT
 UID:238063386@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261004T163000Z
 DTEND:20261004T183000Z
 SUMMARY:Together Sunday
@@ -1249,7 +1225,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/238063386
 END:VEVENT
 BEGIN:VEVENT
 UID:238726610@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261005T140000Z
 DTEND:20261006T020000Z
 SUMMARY:All Day Worship + Prayer
@@ -1262,7 +1238,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/238726610
 END:VEVENT
 BEGIN:VEVENT
 UID:200273018@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261005T140000Z
 DTEND:20261005T150000Z
 SUMMARY:Altar
@@ -1273,7 +1249,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273018
 END:VEVENT
 BEGIN:VEVENT
 UID:200272339@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261007T190000Z
 DTEND:20261007T200000Z
 SUMMARY:Altar
@@ -1284,7 +1260,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272339
 END:VEVENT
 BEGIN:VEVENT
 UID:222228591@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261008T013000Z
 DTEND:20261008T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1296,7 +1272,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228591
 END:VEVENT
 BEGIN:VEVENT
 UID:222226174@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261009T013000Z
 DTEND:20261009T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1309,7 +1285,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226174
 END:VEVENT
 BEGIN:VEVENT
 UID:200191862@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261009T143000Z
 DTEND:20261009T153000Z
 SUMMARY:Men's Bible Study
@@ -1322,7 +1298,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191862
 END:VEVENT
 BEGIN:VEVENT
 UID:200190659@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261011T163000Z
 DTEND:20261011T183000Z
 SUMMARY:Sunday Gathering
@@ -1335,7 +1311,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190659
 END:VEVENT
 BEGIN:VEVENT
 UID:200273019@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261012T140000Z
 DTEND:20261012T150000Z
 SUMMARY:Altar
@@ -1346,7 +1322,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273019
 END:VEVENT
 BEGIN:VEVENT
 UID:200272340@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261014T190000Z
 DTEND:20261014T200000Z
 SUMMARY:Altar
@@ -1357,7 +1333,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200272340
 END:VEVENT
 BEGIN:VEVENT
 UID:222228592@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261015T013000Z
 DTEND:20261015T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1369,7 +1345,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228592
 END:VEVENT
 BEGIN:VEVENT
 UID:222226175@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261016T013000Z
 DTEND:20261016T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1382,7 +1358,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226175
 END:VEVENT
 BEGIN:VEVENT
 UID:239794045@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261016T013000Z
 DTEND:20261016T023000Z
 SUMMARY:House of Prayer
@@ -1394,7 +1370,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/239794045
 END:VEVENT
 BEGIN:VEVENT
 UID:200191863@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261016T143000Z
 DTEND:20261016T153000Z
 SUMMARY:Men's Bible Study
@@ -1407,7 +1383,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200191863
 END:VEVENT
 BEGIN:VEVENT
 UID:238060531@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261017T160000Z
 DTEND:20261017T180000Z
 SUMMARY:Women's Breakfast
@@ -1419,7 +1395,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/238060531
 END:VEVENT
 BEGIN:VEVENT
 UID:200190660@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261018T163000Z
 DTEND:20261018T183000Z
 SUMMARY:Sunday Gathering
@@ -1432,7 +1408,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190660
 END:VEVENT
 BEGIN:VEVENT
 UID:200273020@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261019T140000Z
 DTEND:20261019T150000Z
 SUMMARY:Altar
@@ -1443,7 +1419,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273020
 END:VEVENT
 BEGIN:VEVENT
 UID:240191702@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261021T133000Z
 DTEND:20261021T143000Z
 SUMMARY:Altar
@@ -1454,7 +1430,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191702
 END:VEVENT
 BEGIN:VEVENT
 UID:222228593@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261022T013000Z
 DTEND:20261022T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1466,7 +1442,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228593
 END:VEVENT
 BEGIN:VEVENT
 UID:222226176@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261023T013000Z
 DTEND:20261023T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1479,7 +1455,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226176
 END:VEVENT
 BEGIN:VEVENT
 UID:240601263@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261023T013000Z
 DTEND:20261023T023000Z
 SUMMARY:House of Prayer
@@ -1491,7 +1467,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240601263
 END:VEVENT
 BEGIN:VEVENT
 UID:200190661@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261025T163000Z
 DTEND:20261025T183000Z
 SUMMARY:Sunday Gathering
@@ -1504,7 +1480,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190661
 END:VEVENT
 BEGIN:VEVENT
 UID:200273021@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261026T140000Z
 DTEND:20261026T150000Z
 SUMMARY:Altar
@@ -1515,7 +1491,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273021
 END:VEVENT
 BEGIN:VEVENT
 UID:240983610@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261028T013000Z
 DTEND:20261028T023000Z
 SUMMARY:House of Prayer
@@ -1527,7 +1503,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240983610
 END:VEVENT
 BEGIN:VEVENT
 UID:240191703@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261028T133000Z
 DTEND:20261028T143000Z
 SUMMARY:Altar
@@ -1538,7 +1514,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191703
 END:VEVENT
 BEGIN:VEVENT
 UID:222225946@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261029T013000Z
 DTEND:20261029T033000Z
 SUMMARY:Español - ALTAR
@@ -1550,7 +1526,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225946
 END:VEVENT
 BEGIN:VEVENT
 UID:222228594@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261029T013000Z
 DTEND:20261029T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1562,7 +1538,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228594
 END:VEVENT
 BEGIN:VEVENT
 UID:222226177@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261030T013000Z
 DTEND:20261030T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1575,7 +1551,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226177
 END:VEVENT
 BEGIN:VEVENT
 UID:200190662@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261101T173000Z
 DTEND:20261101T193000Z
 SUMMARY:Sunday Gathering
@@ -1588,7 +1564,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190662
 END:VEVENT
 BEGIN:VEVENT
 UID:200273022@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261102T150000Z
 DTEND:20261102T160000Z
 SUMMARY:Altar
@@ -1599,7 +1575,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273022
 END:VEVENT
 BEGIN:VEVENT
 UID:241618960@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261104T023000Z
 DTEND:20261104T033000Z
 SUMMARY:House of Prayer
@@ -1611,7 +1587,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/241618960
 END:VEVENT
 BEGIN:VEVENT
 UID:240191704@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261104T143000Z
 DTEND:20261104T153000Z
 SUMMARY:Altar
@@ -1622,7 +1598,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191704
 END:VEVENT
 BEGIN:VEVENT
 UID:222228595@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261105T023000Z
 DTEND:20261105T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1634,7 +1610,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228595
 END:VEVENT
 BEGIN:VEVENT
 UID:222226178@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261106T023000Z
 DTEND:20261106T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1647,7 +1623,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226178
 END:VEVENT
 BEGIN:VEVENT
 UID:200190663@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261108T173000Z
 DTEND:20261108T193000Z
 SUMMARY:Sunday Gathering
@@ -1660,7 +1636,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190663
 END:VEVENT
 BEGIN:VEVENT
 UID:200273023@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261109T150000Z
 DTEND:20261109T160000Z
 SUMMARY:Altar
@@ -1671,7 +1647,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273023
 END:VEVENT
 BEGIN:VEVENT
 UID:240191705@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261111T143000Z
 DTEND:20261111T153000Z
 SUMMARY:Altar
@@ -1682,7 +1658,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191705
 END:VEVENT
 BEGIN:VEVENT
 UID:222228596@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261112T023000Z
 DTEND:20261112T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1694,7 +1670,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228596
 END:VEVENT
 BEGIN:VEVENT
 UID:222226179@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261113T023000Z
 DTEND:20261113T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1707,7 +1683,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226179
 END:VEVENT
 BEGIN:VEVENT
 UID:200190664@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261115T173000Z
 DTEND:20261115T193000Z
 SUMMARY:Sunday Gathering
@@ -1720,7 +1696,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190664
 END:VEVENT
 BEGIN:VEVENT
 UID:200273024@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261116T150000Z
 DTEND:20261116T160000Z
 SUMMARY:Altar
@@ -1731,7 +1707,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273024
 END:VEVENT
 BEGIN:VEVENT
 UID:240191706@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261118T143000Z
 DTEND:20261118T153000Z
 SUMMARY:Altar
@@ -1742,7 +1718,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191706
 END:VEVENT
 BEGIN:VEVENT
 UID:222228597@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261119T023000Z
 DTEND:20261119T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1754,7 +1730,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228597
 END:VEVENT
 BEGIN:VEVENT
 UID:222226180@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261120T023000Z
 DTEND:20261120T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1767,7 +1743,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226180
 END:VEVENT
 BEGIN:VEVENT
 UID:200190665@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261122T173000Z
 DTEND:20261122T193000Z
 SUMMARY:Sunday Gathering
@@ -1780,7 +1756,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190665
 END:VEVENT
 BEGIN:VEVENT
 UID:200273025@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261123T150000Z
 DTEND:20261123T160000Z
 SUMMARY:Altar
@@ -1791,7 +1767,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273025
 END:VEVENT
 BEGIN:VEVENT
 UID:240191707@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261125T143000Z
 DTEND:20261125T153000Z
 SUMMARY:Altar
@@ -1802,7 +1778,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191707
 END:VEVENT
 BEGIN:VEVENT
 UID:222225947@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261126T023000Z
 DTEND:20261126T043000Z
 SUMMARY:Español - ALTAR
@@ -1814,7 +1790,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225947
 END:VEVENT
 BEGIN:VEVENT
 UID:222228598@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261126T023000Z
 DTEND:20261126T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1826,7 +1802,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228598
 END:VEVENT
 BEGIN:VEVENT
 UID:222226181@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261127T023000Z
 DTEND:20261127T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1839,7 +1815,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226181
 END:VEVENT
 BEGIN:VEVENT
 UID:200190666@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261129T173000Z
 DTEND:20261129T193000Z
 SUMMARY:Sunday Gathering
@@ -1852,7 +1828,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190666
 END:VEVENT
 BEGIN:VEVENT
 UID:200273026@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261130T150000Z
 DTEND:20261130T160000Z
 SUMMARY:Altar
@@ -1863,7 +1839,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273026
 END:VEVENT
 BEGIN:VEVENT
 UID:240191708@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261202T143000Z
 DTEND:20261202T153000Z
 SUMMARY:Altar
@@ -1874,7 +1850,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/240191708
 END:VEVENT
 BEGIN:VEVENT
 UID:222228599@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261203T023000Z
 DTEND:20261203T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -1886,7 +1862,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228599
 END:VEVENT
 BEGIN:VEVENT
 UID:244120067@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261203T023000Z
 DTEND:20261203T033000Z
 SUMMARY:House of Prayer
@@ -1898,7 +1874,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244120067
 END:VEVENT
 BEGIN:VEVENT
 UID:222226182@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261204T023000Z
 DTEND:20261204T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -1911,7 +1887,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226182
 END:VEVENT
 BEGIN:VEVENT
 UID:244491988@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261205T173000Z
 DTEND:20261205T193000Z
 SUMMARY:Women's Breakfast
@@ -1924,7 +1900,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244491988
 END:VEVENT
 BEGIN:VEVENT
 UID:244497981@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
 SUMMARY:Men's Summit
@@ -1938,7 +1914,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244497981
 END:VEVENT
 BEGIN:VEVENT
 UID:200190667@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261206T173000Z
 DTEND:20261206T193000Z
 SUMMARY:Sunday Gathering
@@ -1951,7 +1927,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190667
 END:VEVENT
 BEGIN:VEVENT
 UID:244120243@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261206T173000Z
 DTEND:20261206T203000Z
 SUMMARY:Together Sunday
@@ -1966,7 +1942,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244120243
 END:VEVENT
 BEGIN:VEVENT
 UID:200273027@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261207T150000Z
 DTEND:20261207T160000Z
 SUMMARY:Altar
@@ -1977,7 +1953,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273027
 END:VEVENT
 BEGIN:VEVENT
 UID:243245607@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261209T180000Z
 DTEND:20261209T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -1993,7 +1969,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245607
 END:VEVENT
 BEGIN:VEVENT
 UID:222228600@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261210T023000Z
 DTEND:20261210T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2005,7 +1981,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228600
 END:VEVENT
 BEGIN:VEVENT
 UID:244646220@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261210T023000Z
 DTEND:20261210T033000Z
 SUMMARY:House of Prayer
@@ -2017,7 +1993,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244646220
 END:VEVENT
 BEGIN:VEVENT
 UID:244647147@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261210T143000Z
 DTEND:20261210T153000Z
 SUMMARY:Altar
@@ -2028,7 +2004,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647147
 END:VEVENT
 BEGIN:VEVENT
 UID:222226183@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261211T023000Z
 DTEND:20261211T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2041,7 +2017,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226183
 END:VEVENT
 BEGIN:VEVENT
 UID:200190668@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
 SUMMARY:Sunday Gathering
@@ -2054,7 +2030,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190668
 END:VEVENT
 BEGIN:VEVENT
 UID:200273028@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261214T150000Z
 DTEND:20261214T160000Z
 SUMMARY:Altar
@@ -2065,7 +2041,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273028
 END:VEVENT
 BEGIN:VEVENT
 UID:243245608@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261216T180000Z
 DTEND:20261216T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2081,7 +2057,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245608
 END:VEVENT
 BEGIN:VEVENT
 UID:222228601@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261217T023000Z
 DTEND:20261217T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2093,7 +2069,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228601
 END:VEVENT
 BEGIN:VEVENT
 UID:244646228@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261217T023000Z
 DTEND:20261217T033000Z
 SUMMARY:House of Prayer
@@ -2105,7 +2081,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244646228
 END:VEVENT
 BEGIN:VEVENT
 UID:244647148@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261217T143000Z
 DTEND:20261217T153000Z
 SUMMARY:Altar
@@ -2116,7 +2092,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647148
 END:VEVENT
 BEGIN:VEVENT
 UID:222226184@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261218T023000Z
 DTEND:20261218T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2129,7 +2105,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226184
 END:VEVENT
 BEGIN:VEVENT
 UID:245450470@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261220T020000Z
 DTEND:20261220T033000Z
 SUMMARY:Christmas Caroling
@@ -2145,7 +2121,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/245450470
 END:VEVENT
 BEGIN:VEVENT
 UID:200190669@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261220T173000Z
 DTEND:20261220T193000Z
 SUMMARY:Sunday Gathering
@@ -2158,7 +2134,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190669
 END:VEVENT
 BEGIN:VEVENT
 UID:245450544@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261221T030000Z
 DTEND:20261221T043000Z
 SUMMARY:Carols by Candlelight
@@ -2172,7 +2148,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/245450544
 END:VEVENT
 BEGIN:VEVENT
 UID:200273029@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261221T150000Z
 DTEND:20261221T160000Z
 SUMMARY:Altar
@@ -2183,7 +2159,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273029
 END:VEVENT
 BEGIN:VEVENT
 UID:243245609@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261223T180000Z
 DTEND:20261223T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2199,7 +2175,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245609
 END:VEVENT
 BEGIN:VEVENT
 UID:222228602@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261224T023000Z
 DTEND:20261224T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2211,7 +2187,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228602
 END:VEVENT
 BEGIN:VEVENT
 UID:244647149@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261224T143000Z
 DTEND:20261224T153000Z
 SUMMARY:Altar
@@ -2222,7 +2198,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647149
 END:VEVENT
 BEGIN:VEVENT
 UID:243919261@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261224T210000Z
 DTEND:20261224T220000Z
 SUMMARY:Christmas Eve
@@ -2235,7 +2211,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243919261
 END:VEVENT
 BEGIN:VEVENT
 UID:222226185@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261225T023000Z
 DTEND:20261225T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2248,7 +2224,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226185
 END:VEVENT
 BEGIN:VEVENT
 UID:200190670@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261227T173000Z
 DTEND:20261227T193000Z
 SUMMARY:Sunday Gathering
@@ -2261,7 +2237,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190670
 END:VEVENT
 BEGIN:VEVENT
 UID:200273030@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261228T150000Z
 DTEND:20261228T160000Z
 SUMMARY:Altar
@@ -2272,7 +2248,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273030
 END:VEVENT
 BEGIN:VEVENT
 UID:243245610@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261230T180000Z
 DTEND:20261230T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2288,7 +2264,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245610
 END:VEVENT
 BEGIN:VEVENT
 UID:222225948@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261231T023000Z
 DTEND:20261231T043000Z
 SUMMARY:Español - ALTAR
@@ -2300,7 +2276,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225948
 END:VEVENT
 BEGIN:VEVENT
 UID:222228603@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261231T023000Z
 DTEND:20261231T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2312,7 +2288,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228603
 END:VEVENT
 BEGIN:VEVENT
 UID:244647150@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20261231T143000Z
 DTEND:20261231T153000Z
 SUMMARY:Altar
@@ -2323,7 +2299,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647150
 END:VEVENT
 BEGIN:VEVENT
 UID:222226186@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270101T023000Z
 DTEND:20270101T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2336,7 +2312,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226186
 END:VEVENT
 BEGIN:VEVENT
 UID:200190671@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270103T173000Z
 DTEND:20270103T193000Z
 SUMMARY:Sunday Gathering
@@ -2349,7 +2325,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190671
 END:VEVENT
 BEGIN:VEVENT
 UID:245092736@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270103T193000Z
 DTEND:20270103T210000Z
 SUMMARY:Equipping Lunch
@@ -2362,7 +2338,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/245092736
 END:VEVENT
 BEGIN:VEVENT
 UID:200273031@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270104T150000Z
 DTEND:20270104T160000Z
 SUMMARY:Altar
@@ -2373,7 +2349,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273031
 END:VEVENT
 BEGIN:VEVENT
 UID:243245611@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270106T180000Z
 DTEND:20270106T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2389,7 +2365,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245611
 END:VEVENT
 BEGIN:VEVENT
 UID:244932869@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270106T180000Z
 DTEND:20270106T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2400,7 +2376,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244932869
 END:VEVENT
 BEGIN:VEVENT
 UID:222228604@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270107T023000Z
 DTEND:20270107T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2412,7 +2388,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228604
 END:VEVENT
 BEGIN:VEVENT
 UID:244647151@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270107T143000Z
 DTEND:20270107T153000Z
 SUMMARY:Altar
@@ -2423,7 +2399,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647151
 END:VEVENT
 BEGIN:VEVENT
 UID:222226187@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270108T023000Z
 DTEND:20270108T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2436,7 +2412,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226187
 END:VEVENT
 BEGIN:VEVENT
 UID:200190672@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270110T173000Z
 DTEND:20270110T193000Z
 SUMMARY:Sunday Gathering
@@ -2449,7 +2425,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190672
 END:VEVENT
 BEGIN:VEVENT
 UID:243918785@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270110T191500Z
 DTEND:20270110T201500Z
 SUMMARY:Intro to Radiant
@@ -2465,7 +2441,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243918785
 END:VEVENT
 BEGIN:VEVENT
 UID:200273032@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270111T150000Z
 DTEND:20270111T160000Z
 SUMMARY:Altar
@@ -2476,7 +2452,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273032
 END:VEVENT
 BEGIN:VEVENT
 UID:243245612@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270113T180000Z
 DTEND:20270113T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2492,7 +2468,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245612
 END:VEVENT
 BEGIN:VEVENT
 UID:222228605@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270114T023000Z
 DTEND:20270114T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2504,7 +2480,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228605
 END:VEVENT
 BEGIN:VEVENT
 UID:244647152@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270114T143000Z
 DTEND:20270114T153000Z
 SUMMARY:Altar
@@ -2515,7 +2491,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647152
 END:VEVENT
 BEGIN:VEVENT
 UID:222226188@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270115T023000Z
 DTEND:20270115T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2528,7 +2504,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226188
 END:VEVENT
 BEGIN:VEVENT
 UID:200190673@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270117T173000Z
 DTEND:20270117T193000Z
 SUMMARY:Sunday Gathering
@@ -2541,7 +2517,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190673
 END:VEVENT
 BEGIN:VEVENT
 UID:200273033@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270118T150000Z
 DTEND:20270118T160000Z
 SUMMARY:Altar
@@ -2552,7 +2528,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273033
 END:VEVENT
 BEGIN:VEVENT
 UID:243245613@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270120T180000Z
 DTEND:20270120T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2568,7 +2544,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245613
 END:VEVENT
 BEGIN:VEVENT
 UID:222228606@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270121T023000Z
 DTEND:20270121T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2580,7 +2556,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228606
 END:VEVENT
 BEGIN:VEVENT
 UID:244647153@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270121T143000Z
 DTEND:20270121T153000Z
 SUMMARY:Altar
@@ -2591,7 +2567,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647153
 END:VEVENT
 BEGIN:VEVENT
 UID:222226189@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270122T023000Z
 DTEND:20270122T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2604,7 +2580,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226189
 END:VEVENT
 BEGIN:VEVENT
 UID:200190674@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270124T173000Z
 DTEND:20270124T193000Z
 SUMMARY:Sunday Gathering
@@ -2617,7 +2593,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190674
 END:VEVENT
 BEGIN:VEVENT
 UID:200273034@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270125T150000Z
 DTEND:20270125T160000Z
 SUMMARY:Altar
@@ -2628,7 +2604,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273034
 END:VEVENT
 BEGIN:VEVENT
 UID:243245614@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270127T180000Z
 DTEND:20270127T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2644,7 +2620,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245614
 END:VEVENT
 BEGIN:VEVENT
 UID:222225949@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270128T023000Z
 DTEND:20270128T043000Z
 SUMMARY:Español - ALTAR
@@ -2656,7 +2632,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225949
 END:VEVENT
 BEGIN:VEVENT
 UID:222228607@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270128T023000Z
 DTEND:20270128T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2668,7 +2644,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228607
 END:VEVENT
 BEGIN:VEVENT
 UID:244647154@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270128T143000Z
 DTEND:20270128T153000Z
 SUMMARY:Altar
@@ -2679,7 +2655,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647154
 END:VEVENT
 BEGIN:VEVENT
 UID:222226190@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270129T023000Z
 DTEND:20270129T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2692,7 +2668,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226190
 END:VEVENT
 BEGIN:VEVENT
 UID:200190675@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270131T173000Z
 DTEND:20270131T193000Z
 SUMMARY:Sunday Gathering
@@ -2705,7 +2681,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190675
 END:VEVENT
 BEGIN:VEVENT
 UID:200273035@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270201T150000Z
 DTEND:20270201T160000Z
 SUMMARY:Altar
@@ -2716,7 +2692,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273035
 END:VEVENT
 BEGIN:VEVENT
 UID:243245615@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270203T180000Z
 DTEND:20270203T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2732,7 +2708,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/243245615
 END:VEVENT
 BEGIN:VEVENT
 UID:222228608@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270204T023000Z
 DTEND:20270204T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2744,7 +2720,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228608
 END:VEVENT
 BEGIN:VEVENT
 UID:244647155@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270204T143000Z
 DTEND:20270204T153000Z
 SUMMARY:Altar
@@ -2755,7 +2731,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647155
 END:VEVENT
 BEGIN:VEVENT
 UID:222226191@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270205T023000Z
 DTEND:20270205T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2768,7 +2744,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226191
 END:VEVENT
 BEGIN:VEVENT
 UID:200190676@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270207T173000Z
 DTEND:20270207T193000Z
 SUMMARY:Sunday Gathering
@@ -2781,7 +2757,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190676
 END:VEVENT
 BEGIN:VEVENT
 UID:200273036@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270208T150000Z
 DTEND:20270208T160000Z
 SUMMARY:Altar
@@ -2792,7 +2768,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273036
 END:VEVENT
 BEGIN:VEVENT
 UID:244933878@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270210T180000Z
 DTEND:20270210T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2808,7 +2784,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244933878
 END:VEVENT
 BEGIN:VEVENT
 UID:222228609@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270211T023000Z
 DTEND:20270211T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2820,7 +2796,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228609
 END:VEVENT
 BEGIN:VEVENT
 UID:244647156@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270211T143000Z
 DTEND:20270211T153000Z
 SUMMARY:Altar
@@ -2831,7 +2807,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647156
 END:VEVENT
 BEGIN:VEVENT
 UID:222226192@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270212T023000Z
 DTEND:20270212T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2844,7 +2820,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226192
 END:VEVENT
 BEGIN:VEVENT
 UID:200190677@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270214T173000Z
 DTEND:20270214T193000Z
 SUMMARY:Sunday Gathering
@@ -2857,7 +2833,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190677
 END:VEVENT
 BEGIN:VEVENT
 UID:200273037@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270215T150000Z
 DTEND:20270215T160000Z
 SUMMARY:Altar
@@ -2868,7 +2844,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273037
 END:VEVENT
 BEGIN:VEVENT
 UID:244933879@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270217T180000Z
 DTEND:20270217T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2884,7 +2860,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244933879
 END:VEVENT
 BEGIN:VEVENT
 UID:222228610@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270218T023000Z
 DTEND:20270218T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2896,7 +2872,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228610
 END:VEVENT
 BEGIN:VEVENT
 UID:244647157@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270218T143000Z
 DTEND:20270218T153000Z
 SUMMARY:Altar
@@ -2907,7 +2883,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647157
 END:VEVENT
 BEGIN:VEVENT
 UID:222226193@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270219T023000Z
 DTEND:20270219T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -2920,7 +2896,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226193
 END:VEVENT
 BEGIN:VEVENT
 UID:200190678@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270221T173000Z
 DTEND:20270221T193000Z
 SUMMARY:Sunday Gathering
@@ -2933,7 +2909,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190678
 END:VEVENT
 BEGIN:VEVENT
 UID:200273038@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270222T150000Z
 DTEND:20270222T160000Z
 SUMMARY:Altar
@@ -2944,7 +2920,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273038
 END:VEVENT
 BEGIN:VEVENT
 UID:244933880@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270224T180000Z
 DTEND:20270224T190000Z
 SUMMARY:Flourishing in Motherhood Bible Study
@@ -2960,7 +2936,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244933880
 END:VEVENT
 BEGIN:VEVENT
 UID:222225950@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270225T023000Z
 DTEND:20270225T043000Z
 SUMMARY:Español - ALTAR
@@ -2972,7 +2948,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225950
 END:VEVENT
 BEGIN:VEVENT
 UID:222228611@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270225T023000Z
 DTEND:20270225T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -2984,7 +2960,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228611
 END:VEVENT
 BEGIN:VEVENT
 UID:244647158@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270225T143000Z
 DTEND:20270225T153000Z
 SUMMARY:Altar
@@ -2995,7 +2971,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647158
 END:VEVENT
 BEGIN:VEVENT
 UID:222226194@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270226T023000Z
 DTEND:20270226T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3008,7 +2984,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226194
 END:VEVENT
 BEGIN:VEVENT
 UID:200190679@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270228T173000Z
 DTEND:20270228T193000Z
 SUMMARY:Sunday Gathering
@@ -3021,7 +2997,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190679
 END:VEVENT
 BEGIN:VEVENT
 UID:200273039@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270301T150000Z
 DTEND:20270301T160000Z
 SUMMARY:Altar
@@ -3032,7 +3008,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273039
 END:VEVENT
 BEGIN:VEVENT
 UID:222228612@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270304T023000Z
 DTEND:20270304T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3044,7 +3020,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228612
 END:VEVENT
 BEGIN:VEVENT
 UID:244647159@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270304T143000Z
 DTEND:20270304T153000Z
 SUMMARY:Altar
@@ -3055,7 +3031,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647159
 END:VEVENT
 BEGIN:VEVENT
 UID:222226195@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270305T023000Z
 DTEND:20270305T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3068,7 +3044,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226195
 END:VEVENT
 BEGIN:VEVENT
 UID:200190680@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270307T173000Z
 DTEND:20270307T193000Z
 SUMMARY:Sunday Gathering
@@ -3081,7 +3057,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190680
 END:VEVENT
 BEGIN:VEVENT
 UID:200273040@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270308T150000Z
 DTEND:20270308T160000Z
 SUMMARY:Altar
@@ -3092,7 +3068,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273040
 END:VEVENT
 BEGIN:VEVENT
 UID:222228613@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270311T023000Z
 DTEND:20270311T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3104,7 +3080,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228613
 END:VEVENT
 BEGIN:VEVENT
 UID:244647160@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270311T143000Z
 DTEND:20270311T153000Z
 SUMMARY:Altar
@@ -3115,7 +3091,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647160
 END:VEVENT
 BEGIN:VEVENT
 UID:222226196@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270312T023000Z
 DTEND:20270312T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3128,7 +3104,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226196
 END:VEVENT
 BEGIN:VEVENT
 UID:200190681@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270314T163000Z
 DTEND:20270314T183000Z
 SUMMARY:Sunday Gathering
@@ -3141,7 +3117,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190681
 END:VEVENT
 BEGIN:VEVENT
 UID:200273041@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270315T140000Z
 DTEND:20270315T150000Z
 SUMMARY:Altar
@@ -3152,7 +3128,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273041
 END:VEVENT
 BEGIN:VEVENT
 UID:222228614@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270318T013000Z
 DTEND:20270318T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3164,7 +3140,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228614
 END:VEVENT
 BEGIN:VEVENT
 UID:244647161@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270318T133000Z
 DTEND:20270318T143000Z
 SUMMARY:Altar
@@ -3175,7 +3151,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647161
 END:VEVENT
 BEGIN:VEVENT
 UID:222226197@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270319T013000Z
 DTEND:20270319T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3188,7 +3164,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226197
 END:VEVENT
 BEGIN:VEVENT
 UID:200190682@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270321T163000Z
 DTEND:20270321T183000Z
 SUMMARY:Sunday Gathering
@@ -3201,7 +3177,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190682
 END:VEVENT
 BEGIN:VEVENT
 UID:200273042@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270322T140000Z
 DTEND:20270322T150000Z
 SUMMARY:Altar
@@ -3212,7 +3188,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273042
 END:VEVENT
 BEGIN:VEVENT
 UID:222228615@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270325T013000Z
 DTEND:20270325T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3224,7 +3200,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228615
 END:VEVENT
 BEGIN:VEVENT
 UID:244647162@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270325T133000Z
 DTEND:20270325T143000Z
 SUMMARY:Altar
@@ -3235,7 +3211,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647162
 END:VEVENT
 BEGIN:VEVENT
 UID:222226198@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270326T013000Z
 DTEND:20270326T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3248,7 +3224,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226198
 END:VEVENT
 BEGIN:VEVENT
 UID:200190683@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270328T163000Z
 DTEND:20270328T183000Z
 SUMMARY:Sunday Gathering
@@ -3261,7 +3237,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190683
 END:VEVENT
 BEGIN:VEVENT
 UID:200273043@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270329T140000Z
 DTEND:20270329T150000Z
 SUMMARY:Altar
@@ -3272,7 +3248,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273043
 END:VEVENT
 BEGIN:VEVENT
 UID:222225951@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270401T013000Z
 DTEND:20270401T033000Z
 SUMMARY:Español - ALTAR
@@ -3284,7 +3260,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225951
 END:VEVENT
 BEGIN:VEVENT
 UID:222228616@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270401T013000Z
 DTEND:20270401T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3296,7 +3272,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228616
 END:VEVENT
 BEGIN:VEVENT
 UID:244647163@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270401T133000Z
 DTEND:20270401T143000Z
 SUMMARY:Altar
@@ -3307,7 +3283,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647163
 END:VEVENT
 BEGIN:VEVENT
 UID:222226199@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270402T013000Z
 DTEND:20270402T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3320,7 +3296,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226199
 END:VEVENT
 BEGIN:VEVENT
 UID:200190684@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270404T163000Z
 DTEND:20270404T183000Z
 SUMMARY:Sunday Gathering
@@ -3333,7 +3309,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190684
 END:VEVENT
 BEGIN:VEVENT
 UID:200273044@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270405T140000Z
 DTEND:20270405T150000Z
 SUMMARY:Altar
@@ -3344,7 +3320,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273044
 END:VEVENT
 BEGIN:VEVENT
 UID:222228617@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270408T013000Z
 DTEND:20270408T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3356,7 +3332,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228617
 END:VEVENT
 BEGIN:VEVENT
 UID:244647164@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270408T133000Z
 DTEND:20270408T143000Z
 SUMMARY:Altar
@@ -3367,7 +3343,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647164
 END:VEVENT
 BEGIN:VEVENT
 UID:222226200@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270409T013000Z
 DTEND:20270409T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3380,7 +3356,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226200
 END:VEVENT
 BEGIN:VEVENT
 UID:200190685@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270411T163000Z
 DTEND:20270411T183000Z
 SUMMARY:Sunday Gathering
@@ -3393,7 +3369,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190685
 END:VEVENT
 BEGIN:VEVENT
 UID:200273045@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270412T140000Z
 DTEND:20270412T150000Z
 SUMMARY:Altar
@@ -3404,7 +3380,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273045
 END:VEVENT
 BEGIN:VEVENT
 UID:222228618@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270415T013000Z
 DTEND:20270415T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3416,7 +3392,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228618
 END:VEVENT
 BEGIN:VEVENT
 UID:244647165@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270415T133000Z
 DTEND:20270415T143000Z
 SUMMARY:Altar
@@ -3427,7 +3403,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647165
 END:VEVENT
 BEGIN:VEVENT
 UID:222226201@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270416T013000Z
 DTEND:20270416T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3440,7 +3416,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226201
 END:VEVENT
 BEGIN:VEVENT
 UID:200190686@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270418T163000Z
 DTEND:20270418T183000Z
 SUMMARY:Sunday Gathering
@@ -3453,7 +3429,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190686
 END:VEVENT
 BEGIN:VEVENT
 UID:200273046@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270419T140000Z
 DTEND:20270419T150000Z
 SUMMARY:Altar
@@ -3464,7 +3440,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273046
 END:VEVENT
 BEGIN:VEVENT
 UID:222228619@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270422T013000Z
 DTEND:20270422T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3476,7 +3452,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228619
 END:VEVENT
 BEGIN:VEVENT
 UID:244647166@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270422T133000Z
 DTEND:20270422T143000Z
 SUMMARY:Altar
@@ -3487,7 +3463,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647166
 END:VEVENT
 BEGIN:VEVENT
 UID:222226202@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270423T013000Z
 DTEND:20270423T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3500,7 +3476,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226202
 END:VEVENT
 BEGIN:VEVENT
 UID:200190687@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270425T163000Z
 DTEND:20270425T183000Z
 SUMMARY:Sunday Gathering
@@ -3513,7 +3489,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190687
 END:VEVENT
 BEGIN:VEVENT
 UID:200273047@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270426T140000Z
 DTEND:20270426T150000Z
 SUMMARY:Altar
@@ -3524,7 +3500,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273047
 END:VEVENT
 BEGIN:VEVENT
 UID:222225952@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270429T013000Z
 DTEND:20270429T033000Z
 SUMMARY:Español - ALTAR
@@ -3536,7 +3512,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225952
 END:VEVENT
 BEGIN:VEVENT
 UID:222228620@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270429T013000Z
 DTEND:20270429T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3548,7 +3524,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228620
 END:VEVENT
 BEGIN:VEVENT
 UID:244647167@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270429T133000Z
 DTEND:20270429T143000Z
 SUMMARY:Altar
@@ -3559,7 +3535,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647167
 END:VEVENT
 BEGIN:VEVENT
 UID:222226203@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270430T013000Z
 DTEND:20270430T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3572,7 +3548,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226203
 END:VEVENT
 BEGIN:VEVENT
 UID:200190688@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270502T163000Z
 DTEND:20270502T183000Z
 SUMMARY:Sunday Gathering
@@ -3585,7 +3561,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190688
 END:VEVENT
 BEGIN:VEVENT
 UID:200273048@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270503T140000Z
 DTEND:20270503T150000Z
 SUMMARY:Altar
@@ -3596,7 +3572,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273048
 END:VEVENT
 BEGIN:VEVENT
 UID:222228621@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270506T013000Z
 DTEND:20270506T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3608,7 +3584,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228621
 END:VEVENT
 BEGIN:VEVENT
 UID:244647168@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270506T133000Z
 DTEND:20270506T143000Z
 SUMMARY:Altar
@@ -3619,7 +3595,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647168
 END:VEVENT
 BEGIN:VEVENT
 UID:222226204@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270507T013000Z
 DTEND:20270507T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3632,7 +3608,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226204
 END:VEVENT
 BEGIN:VEVENT
 UID:200190689@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270509T163000Z
 DTEND:20270509T183000Z
 SUMMARY:Sunday Gathering
@@ -3645,7 +3621,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190689
 END:VEVENT
 BEGIN:VEVENT
 UID:200273049@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270510T140000Z
 DTEND:20270510T150000Z
 SUMMARY:Altar
@@ -3656,7 +3632,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273049
 END:VEVENT
 BEGIN:VEVENT
 UID:222228622@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270513T013000Z
 DTEND:20270513T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3668,7 +3644,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228622
 END:VEVENT
 BEGIN:VEVENT
 UID:244647169@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270513T133000Z
 DTEND:20270513T143000Z
 SUMMARY:Altar
@@ -3679,7 +3655,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647169
 END:VEVENT
 BEGIN:VEVENT
 UID:222226205@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270514T013000Z
 DTEND:20270514T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3692,7 +3668,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226205
 END:VEVENT
 BEGIN:VEVENT
 UID:200190690@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270516T163000Z
 DTEND:20270516T183000Z
 SUMMARY:Sunday Gathering
@@ -3705,7 +3681,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190690
 END:VEVENT
 BEGIN:VEVENT
 UID:200273050@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270517T140000Z
 DTEND:20270517T150000Z
 SUMMARY:Altar
@@ -3716,7 +3692,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273050
 END:VEVENT
 BEGIN:VEVENT
 UID:222228623@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270520T013000Z
 DTEND:20270520T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3728,7 +3704,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228623
 END:VEVENT
 BEGIN:VEVENT
 UID:244647170@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270520T133000Z
 DTEND:20270520T143000Z
 SUMMARY:Altar
@@ -3739,7 +3715,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647170
 END:VEVENT
 BEGIN:VEVENT
 UID:222226206@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270521T013000Z
 DTEND:20270521T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3752,7 +3728,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226206
 END:VEVENT
 BEGIN:VEVENT
 UID:200190691@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270523T163000Z
 DTEND:20270523T183000Z
 SUMMARY:Sunday Gathering
@@ -3765,7 +3741,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190691
 END:VEVENT
 BEGIN:VEVENT
 UID:200273051@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270524T140000Z
 DTEND:20270524T150000Z
 SUMMARY:Altar
@@ -3776,7 +3752,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273051
 END:VEVENT
 BEGIN:VEVENT
 UID:222225953@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270527T013000Z
 DTEND:20270527T033000Z
 SUMMARY:Español - ALTAR
@@ -3788,7 +3764,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225953
 END:VEVENT
 BEGIN:VEVENT
 UID:222228624@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270527T013000Z
 DTEND:20270527T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3800,7 +3776,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228624
 END:VEVENT
 BEGIN:VEVENT
 UID:244647171@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270527T133000Z
 DTEND:20270527T143000Z
 SUMMARY:Altar
@@ -3811,7 +3787,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647171
 END:VEVENT
 BEGIN:VEVENT
 UID:222226207@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270528T013000Z
 DTEND:20270528T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3824,7 +3800,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226207
 END:VEVENT
 BEGIN:VEVENT
 UID:200190692@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270530T163000Z
 DTEND:20270530T183000Z
 SUMMARY:Sunday Gathering
@@ -3837,7 +3813,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190692
 END:VEVENT
 BEGIN:VEVENT
 UID:200273052@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270531T140000Z
 DTEND:20270531T150000Z
 SUMMARY:Altar
@@ -3848,7 +3824,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273052
 END:VEVENT
 BEGIN:VEVENT
 UID:222228625@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270603T013000Z
 DTEND:20270603T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3860,7 +3836,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228625
 END:VEVENT
 BEGIN:VEVENT
 UID:244647172@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270603T133000Z
 DTEND:20270603T143000Z
 SUMMARY:Altar
@@ -3871,7 +3847,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647172
 END:VEVENT
 BEGIN:VEVENT
 UID:222226208@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270604T013000Z
 DTEND:20270604T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3884,7 +3860,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226208
 END:VEVENT
 BEGIN:VEVENT
 UID:200190693@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270606T163000Z
 DTEND:20270606T183000Z
 SUMMARY:Sunday Gathering
@@ -3897,7 +3873,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190693
 END:VEVENT
 BEGIN:VEVENT
 UID:200273053@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270607T140000Z
 DTEND:20270607T150000Z
 SUMMARY:Altar
@@ -3908,7 +3884,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273053
 END:VEVENT
 BEGIN:VEVENT
 UID:222228626@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270610T013000Z
 DTEND:20270610T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3920,7 +3896,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228626
 END:VEVENT
 BEGIN:VEVENT
 UID:244647173@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270610T133000Z
 DTEND:20270610T143000Z
 SUMMARY:Altar
@@ -3931,7 +3907,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647173
 END:VEVENT
 BEGIN:VEVENT
 UID:222226209@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270611T013000Z
 DTEND:20270611T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -3944,7 +3920,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226209
 END:VEVENT
 BEGIN:VEVENT
 UID:200190694@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270613T163000Z
 DTEND:20270613T183000Z
 SUMMARY:Sunday Gathering
@@ -3957,7 +3933,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190694
 END:VEVENT
 BEGIN:VEVENT
 UID:200273054@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270614T140000Z
 DTEND:20270614T150000Z
 SUMMARY:Altar
@@ -3968,7 +3944,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273054
 END:VEVENT
 BEGIN:VEVENT
 UID:222228627@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270617T013000Z
 DTEND:20270617T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -3980,7 +3956,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228627
 END:VEVENT
 BEGIN:VEVENT
 UID:244647174@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270617T133000Z
 DTEND:20270617T143000Z
 SUMMARY:Altar
@@ -3991,7 +3967,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647174
 END:VEVENT
 BEGIN:VEVENT
 UID:222226210@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270618T013000Z
 DTEND:20270618T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4004,7 +3980,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226210
 END:VEVENT
 BEGIN:VEVENT
 UID:200190695@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270620T163000Z
 DTEND:20270620T183000Z
 SUMMARY:Sunday Gathering
@@ -4017,7 +3993,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190695
 END:VEVENT
 BEGIN:VEVENT
 UID:200273055@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270621T140000Z
 DTEND:20270621T150000Z
 SUMMARY:Altar
@@ -4028,7 +4004,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273055
 END:VEVENT
 BEGIN:VEVENT
 UID:222228628@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270624T013000Z
 DTEND:20270624T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4040,7 +4016,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228628
 END:VEVENT
 BEGIN:VEVENT
 UID:244647175@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270624T133000Z
 DTEND:20270624T143000Z
 SUMMARY:Altar
@@ -4051,7 +4027,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647175
 END:VEVENT
 BEGIN:VEVENT
 UID:222226211@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270625T013000Z
 DTEND:20270625T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4064,7 +4040,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226211
 END:VEVENT
 BEGIN:VEVENT
 UID:200190696@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270627T163000Z
 DTEND:20270627T183000Z
 SUMMARY:Sunday Gathering
@@ -4077,7 +4053,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190696
 END:VEVENT
 BEGIN:VEVENT
 UID:200273056@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270628T140000Z
 DTEND:20270628T150000Z
 SUMMARY:Altar
@@ -4088,7 +4064,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273056
 END:VEVENT
 BEGIN:VEVENT
 UID:222225954@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270701T013000Z
 DTEND:20270701T033000Z
 SUMMARY:Español - ALTAR
@@ -4100,7 +4076,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225954
 END:VEVENT
 BEGIN:VEVENT
 UID:222228629@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270701T013000Z
 DTEND:20270701T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4112,7 +4088,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228629
 END:VEVENT
 BEGIN:VEVENT
 UID:244647176@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270701T133000Z
 DTEND:20270701T143000Z
 SUMMARY:Altar
@@ -4123,7 +4099,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647176
 END:VEVENT
 BEGIN:VEVENT
 UID:222226212@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270702T013000Z
 DTEND:20270702T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4136,7 +4112,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226212
 END:VEVENT
 BEGIN:VEVENT
 UID:200190697@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270704T163000Z
 DTEND:20270704T183000Z
 SUMMARY:Sunday Gathering
@@ -4149,7 +4125,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190697
 END:VEVENT
 BEGIN:VEVENT
 UID:200273057@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270705T140000Z
 DTEND:20270705T150000Z
 SUMMARY:Altar
@@ -4160,7 +4136,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273057
 END:VEVENT
 BEGIN:VEVENT
 UID:222228630@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270708T013000Z
 DTEND:20270708T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4172,7 +4148,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228630
 END:VEVENT
 BEGIN:VEVENT
 UID:244647177@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270708T133000Z
 DTEND:20270708T143000Z
 SUMMARY:Altar
@@ -4183,7 +4159,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647177
 END:VEVENT
 BEGIN:VEVENT
 UID:222226213@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270709T013000Z
 DTEND:20270709T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4196,7 +4172,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226213
 END:VEVENT
 BEGIN:VEVENT
 UID:200190698@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270711T163000Z
 DTEND:20270711T183000Z
 SUMMARY:Sunday Gathering
@@ -4209,7 +4185,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190698
 END:VEVENT
 BEGIN:VEVENT
 UID:200273058@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270712T140000Z
 DTEND:20270712T150000Z
 SUMMARY:Altar
@@ -4220,7 +4196,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273058
 END:VEVENT
 BEGIN:VEVENT
 UID:222228631@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270715T013000Z
 DTEND:20270715T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4232,7 +4208,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228631
 END:VEVENT
 BEGIN:VEVENT
 UID:244647178@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270715T133000Z
 DTEND:20270715T143000Z
 SUMMARY:Altar
@@ -4243,7 +4219,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647178
 END:VEVENT
 BEGIN:VEVENT
 UID:222226214@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270716T013000Z
 DTEND:20270716T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4256,7 +4232,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226214
 END:VEVENT
 BEGIN:VEVENT
 UID:200190699@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270718T163000Z
 DTEND:20270718T183000Z
 SUMMARY:Sunday Gathering
@@ -4269,7 +4245,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190699
 END:VEVENT
 BEGIN:VEVENT
 UID:200273059@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270719T140000Z
 DTEND:20270719T150000Z
 SUMMARY:Altar
@@ -4280,7 +4256,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273059
 END:VEVENT
 BEGIN:VEVENT
 UID:222228632@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270722T013000Z
 DTEND:20270722T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4292,7 +4268,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228632
 END:VEVENT
 BEGIN:VEVENT
 UID:244647179@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270722T133000Z
 DTEND:20270722T143000Z
 SUMMARY:Altar
@@ -4303,7 +4279,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647179
 END:VEVENT
 BEGIN:VEVENT
 UID:222226215@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270723T013000Z
 DTEND:20270723T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4316,7 +4292,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226215
 END:VEVENT
 BEGIN:VEVENT
 UID:200190700@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270725T163000Z
 DTEND:20270725T183000Z
 SUMMARY:Sunday Gathering
@@ -4329,7 +4305,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190700
 END:VEVENT
 BEGIN:VEVENT
 UID:200273060@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270726T140000Z
 DTEND:20270726T150000Z
 SUMMARY:Altar
@@ -4340,7 +4316,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273060
 END:VEVENT
 BEGIN:VEVENT
 UID:222225955@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270729T013000Z
 DTEND:20270729T033000Z
 SUMMARY:Español - ALTAR
@@ -4352,7 +4328,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225955
 END:VEVENT
 BEGIN:VEVENT
 UID:222228633@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270729T013000Z
 DTEND:20270729T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4364,7 +4340,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228633
 END:VEVENT
 BEGIN:VEVENT
 UID:244647180@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270729T133000Z
 DTEND:20270729T143000Z
 SUMMARY:Altar
@@ -4375,7 +4351,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647180
 END:VEVENT
 BEGIN:VEVENT
 UID:222226216@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270730T013000Z
 DTEND:20270730T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4388,7 +4364,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226216
 END:VEVENT
 BEGIN:VEVENT
 UID:200190701@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270801T163000Z
 DTEND:20270801T183000Z
 SUMMARY:Sunday Gathering
@@ -4401,7 +4377,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190701
 END:VEVENT
 BEGIN:VEVENT
 UID:200273061@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270802T140000Z
 DTEND:20270802T150000Z
 SUMMARY:Altar
@@ -4412,7 +4388,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273061
 END:VEVENT
 BEGIN:VEVENT
 UID:222228634@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270805T013000Z
 DTEND:20270805T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4424,7 +4400,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228634
 END:VEVENT
 BEGIN:VEVENT
 UID:244647181@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270805T133000Z
 DTEND:20270805T143000Z
 SUMMARY:Altar
@@ -4435,7 +4411,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647181
 END:VEVENT
 BEGIN:VEVENT
 UID:222226217@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270806T013000Z
 DTEND:20270806T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4448,7 +4424,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226217
 END:VEVENT
 BEGIN:VEVENT
 UID:200190702@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270808T163000Z
 DTEND:20270808T183000Z
 SUMMARY:Sunday Gathering
@@ -4461,7 +4437,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190702
 END:VEVENT
 BEGIN:VEVENT
 UID:200273062@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270809T140000Z
 DTEND:20270809T150000Z
 SUMMARY:Altar
@@ -4472,7 +4448,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273062
 END:VEVENT
 BEGIN:VEVENT
 UID:222228635@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270812T013000Z
 DTEND:20270812T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4484,7 +4460,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228635
 END:VEVENT
 BEGIN:VEVENT
 UID:244647182@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270812T133000Z
 DTEND:20270812T143000Z
 SUMMARY:Altar
@@ -4495,7 +4471,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647182
 END:VEVENT
 BEGIN:VEVENT
 UID:222226218@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270813T013000Z
 DTEND:20270813T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4508,7 +4484,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226218
 END:VEVENT
 BEGIN:VEVENT
 UID:200190703@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270815T163000Z
 DTEND:20270815T183000Z
 SUMMARY:Sunday Gathering
@@ -4521,7 +4497,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190703
 END:VEVENT
 BEGIN:VEVENT
 UID:200273063@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270816T140000Z
 DTEND:20270816T150000Z
 SUMMARY:Altar
@@ -4532,7 +4508,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273063
 END:VEVENT
 BEGIN:VEVENT
 UID:222228636@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270819T013000Z
 DTEND:20270819T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4544,7 +4520,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228636
 END:VEVENT
 BEGIN:VEVENT
 UID:244647183@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270819T133000Z
 DTEND:20270819T143000Z
 SUMMARY:Altar
@@ -4555,7 +4531,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647183
 END:VEVENT
 BEGIN:VEVENT
 UID:222226219@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270820T013000Z
 DTEND:20270820T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4568,7 +4544,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226219
 END:VEVENT
 BEGIN:VEVENT
 UID:200190704@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270822T163000Z
 DTEND:20270822T183000Z
 SUMMARY:Sunday Gathering
@@ -4581,7 +4557,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190704
 END:VEVENT
 BEGIN:VEVENT
 UID:200273064@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270823T140000Z
 DTEND:20270823T150000Z
 SUMMARY:Altar
@@ -4592,7 +4568,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273064
 END:VEVENT
 BEGIN:VEVENT
 UID:222225956@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270826T013000Z
 DTEND:20270826T033000Z
 SUMMARY:Español - ALTAR
@@ -4604,7 +4580,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225956
 END:VEVENT
 BEGIN:VEVENT
 UID:222228637@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270826T013000Z
 DTEND:20270826T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4616,7 +4592,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228637
 END:VEVENT
 BEGIN:VEVENT
 UID:244647184@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270826T133000Z
 DTEND:20270826T143000Z
 SUMMARY:Altar
@@ -4627,7 +4603,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647184
 END:VEVENT
 BEGIN:VEVENT
 UID:222226220@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270827T013000Z
 DTEND:20270827T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4640,7 +4616,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226220
 END:VEVENT
 BEGIN:VEVENT
 UID:200190705@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270829T163000Z
 DTEND:20270829T183000Z
 SUMMARY:Sunday Gathering
@@ -4653,7 +4629,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190705
 END:VEVENT
 BEGIN:VEVENT
 UID:200273065@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270830T140000Z
 DTEND:20270830T150000Z
 SUMMARY:Altar
@@ -4664,7 +4640,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273065
 END:VEVENT
 BEGIN:VEVENT
 UID:222228638@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270902T013000Z
 DTEND:20270902T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4676,7 +4652,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228638
 END:VEVENT
 BEGIN:VEVENT
 UID:244647185@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270902T133000Z
 DTEND:20270902T143000Z
 SUMMARY:Altar
@@ -4687,7 +4663,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647185
 END:VEVENT
 BEGIN:VEVENT
 UID:222226221@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270903T013000Z
 DTEND:20270903T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4700,7 +4676,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226221
 END:VEVENT
 BEGIN:VEVENT
 UID:200190706@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270905T163000Z
 DTEND:20270905T183000Z
 SUMMARY:Sunday Gathering
@@ -4713,7 +4689,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190706
 END:VEVENT
 BEGIN:VEVENT
 UID:200273066@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270906T140000Z
 DTEND:20270906T150000Z
 SUMMARY:Altar
@@ -4724,7 +4700,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273066
 END:VEVENT
 BEGIN:VEVENT
 UID:222228639@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270909T013000Z
 DTEND:20270909T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4736,7 +4712,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228639
 END:VEVENT
 BEGIN:VEVENT
 UID:244647186@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270909T133000Z
 DTEND:20270909T143000Z
 SUMMARY:Altar
@@ -4747,7 +4723,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647186
 END:VEVENT
 BEGIN:VEVENT
 UID:222226222@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270910T013000Z
 DTEND:20270910T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4760,7 +4736,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226222
 END:VEVENT
 BEGIN:VEVENT
 UID:200190707@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270912T163000Z
 DTEND:20270912T183000Z
 SUMMARY:Sunday Gathering
@@ -4773,7 +4749,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200190707
 END:VEVENT
 BEGIN:VEVENT
 UID:200273067@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270913T140000Z
 DTEND:20270913T150000Z
 SUMMARY:Altar
@@ -4784,7 +4760,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200273067
 END:VEVENT
 BEGIN:VEVENT
 UID:222228640@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270916T013000Z
 DTEND:20270916T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4796,7 +4772,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228640
 END:VEVENT
 BEGIN:VEVENT
 UID:244647187@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270916T133000Z
 DTEND:20270916T143000Z
 SUMMARY:Altar
@@ -4807,7 +4783,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647187
 END:VEVENT
 BEGIN:VEVENT
 UID:222226223@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270917T013000Z
 DTEND:20270917T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4820,7 +4796,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226223
 END:VEVENT
 BEGIN:VEVENT
 UID:200466699@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270919T163000Z
 DTEND:20270919T183000Z
 SUMMARY:Sunday Gathering
@@ -4833,7 +4809,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200466699
 END:VEVENT
 BEGIN:VEVENT
 UID:200552822@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270920T140000Z
 DTEND:20270920T150000Z
 SUMMARY:Altar
@@ -4844,7 +4820,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/200552822
 END:VEVENT
 BEGIN:VEVENT
 UID:222228641@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270923T013000Z
 DTEND:20270923T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4856,7 +4832,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228641
 END:VEVENT
 BEGIN:VEVENT
 UID:244647188@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270923T133000Z
 DTEND:20270923T143000Z
 SUMMARY:Altar
@@ -4867,7 +4843,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647188
 END:VEVENT
 BEGIN:VEVENT
 UID:222226224@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270924T013000Z
 DTEND:20270924T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4880,7 +4856,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226224
 END:VEVENT
 BEGIN:VEVENT
 UID:201202008@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270926T163000Z
 DTEND:20270926T183000Z
 SUMMARY:Sunday Gathering
@@ -4893,7 +4869,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/201202008
 END:VEVENT
 BEGIN:VEVENT
 UID:201269426@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270927T140000Z
 DTEND:20270927T150000Z
 SUMMARY:Altar
@@ -4904,7 +4880,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/201269426
 END:VEVENT
 BEGIN:VEVENT
 UID:222225957@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270930T013000Z
 DTEND:20270930T033000Z
 SUMMARY:Español - ALTAR
@@ -4916,7 +4892,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225957
 END:VEVENT
 BEGIN:VEVENT
 UID:222228642@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270930T013000Z
 DTEND:20270930T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4928,7 +4904,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228642
 END:VEVENT
 BEGIN:VEVENT
 UID:244647189@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20270930T133000Z
 DTEND:20270930T143000Z
 SUMMARY:Altar
@@ -4939,7 +4915,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647189
 END:VEVENT
 BEGIN:VEVENT
 UID:222226225@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271001T013000Z
 DTEND:20271001T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -4952,7 +4928,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226225
 END:VEVENT
 BEGIN:VEVENT
 UID:201920399@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271003T163000Z
 DTEND:20271003T183000Z
 SUMMARY:Sunday Gathering
@@ -4965,7 +4941,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/201920399
 END:VEVENT
 BEGIN:VEVENT
 UID:201988361@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271004T140000Z
 DTEND:20271004T150000Z
 SUMMARY:Altar
@@ -4976,7 +4952,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/201988361
 END:VEVENT
 BEGIN:VEVENT
 UID:222228643@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271007T013000Z
 DTEND:20271007T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -4988,7 +4964,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228643
 END:VEVENT
 BEGIN:VEVENT
 UID:244647190@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271007T133000Z
 DTEND:20271007T143000Z
 SUMMARY:Altar
@@ -4999,7 +4975,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647190
 END:VEVENT
 BEGIN:VEVENT
 UID:222226226@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271008T013000Z
 DTEND:20271008T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5012,7 +4988,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226226
 END:VEVENT
 BEGIN:VEVENT
 UID:202557503@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271010T163000Z
 DTEND:20271010T183000Z
 SUMMARY:Sunday Gathering
@@ -5025,7 +5001,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/202557503
 END:VEVENT
 BEGIN:VEVENT
 UID:202619933@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271011T140000Z
 DTEND:20271011T150000Z
 SUMMARY:Altar
@@ -5036,7 +5012,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/202619933
 END:VEVENT
 BEGIN:VEVENT
 UID:222228644@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271014T013000Z
 DTEND:20271014T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5048,7 +5024,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228644
 END:VEVENT
 BEGIN:VEVENT
 UID:244647191@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271014T133000Z
 DTEND:20271014T143000Z
 SUMMARY:Altar
@@ -5059,7 +5035,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647191
 END:VEVENT
 BEGIN:VEVENT
 UID:222226227@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271015T013000Z
 DTEND:20271015T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5072,7 +5048,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226227
 END:VEVENT
 BEGIN:VEVENT
 UID:203179965@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271017T163000Z
 DTEND:20271017T183000Z
 SUMMARY:Sunday Gathering
@@ -5085,7 +5061,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/203179965
 END:VEVENT
 BEGIN:VEVENT
 UID:203286613@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271018T140000Z
 DTEND:20271018T150000Z
 SUMMARY:Altar
@@ -5096,7 +5072,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/203286613
 END:VEVENT
 BEGIN:VEVENT
 UID:222228645@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271021T013000Z
 DTEND:20271021T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5108,7 +5084,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228645
 END:VEVENT
 BEGIN:VEVENT
 UID:244647192@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271021T133000Z
 DTEND:20271021T143000Z
 SUMMARY:Altar
@@ -5119,7 +5095,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647192
 END:VEVENT
 BEGIN:VEVENT
 UID:222226228@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271022T013000Z
 DTEND:20271022T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5132,7 +5108,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226228
 END:VEVENT
 BEGIN:VEVENT
 UID:203745160@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271024T163000Z
 DTEND:20271024T183000Z
 SUMMARY:Sunday Gathering
@@ -5145,7 +5121,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/203745160
 END:VEVENT
 BEGIN:VEVENT
 UID:203850393@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271025T140000Z
 DTEND:20271025T150000Z
 SUMMARY:Altar
@@ -5156,7 +5132,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/203850393
 END:VEVENT
 BEGIN:VEVENT
 UID:222225958@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271028T013000Z
 DTEND:20271028T033000Z
 SUMMARY:Español - ALTAR
@@ -5168,7 +5144,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225958
 END:VEVENT
 BEGIN:VEVENT
 UID:222228646@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271028T013000Z
 DTEND:20271028T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5180,7 +5156,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228646
 END:VEVENT
 BEGIN:VEVENT
 UID:244647193@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271028T133000Z
 DTEND:20271028T143000Z
 SUMMARY:Altar
@@ -5191,7 +5167,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647193
 END:VEVENT
 BEGIN:VEVENT
 UID:222226229@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271029T013000Z
 DTEND:20271029T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5204,7 +5180,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226229
 END:VEVENT
 BEGIN:VEVENT
 UID:204392802@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271031T163000Z
 DTEND:20271031T183000Z
 SUMMARY:Sunday Gathering
@@ -5217,7 +5193,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/204392802
 END:VEVENT
 BEGIN:VEVENT
 UID:204436585@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271101T140000Z
 DTEND:20271101T150000Z
 SUMMARY:Altar
@@ -5228,7 +5204,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/204436585
 END:VEVENT
 BEGIN:VEVENT
 UID:222228647@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271104T013000Z
 DTEND:20271104T033000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5240,7 +5216,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228647
 END:VEVENT
 BEGIN:VEVENT
 UID:244647194@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271104T133000Z
 DTEND:20271104T143000Z
 SUMMARY:Altar
@@ -5251,7 +5227,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647194
 END:VEVENT
 BEGIN:VEVENT
 UID:222226230@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271105T013000Z
 DTEND:20271105T033000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5264,7 +5240,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226230
 END:VEVENT
 BEGIN:VEVENT
 UID:205059435@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271107T173000Z
 DTEND:20271107T193000Z
 SUMMARY:Sunday Gathering
@@ -5277,7 +5253,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/205059435
 END:VEVENT
 BEGIN:VEVENT
 UID:205136433@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271108T150000Z
 DTEND:20271108T160000Z
 SUMMARY:Altar
@@ -5288,7 +5264,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/205136433
 END:VEVENT
 BEGIN:VEVENT
 UID:222228648@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271111T023000Z
 DTEND:20271111T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5300,7 +5276,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228648
 END:VEVENT
 BEGIN:VEVENT
 UID:244647195@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271111T143000Z
 DTEND:20271111T153000Z
 SUMMARY:Altar
@@ -5311,7 +5287,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647195
 END:VEVENT
 BEGIN:VEVENT
 UID:222226231@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271112T023000Z
 DTEND:20271112T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5324,7 +5300,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226231
 END:VEVENT
 BEGIN:VEVENT
 UID:205645027@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271114T173000Z
 DTEND:20271114T193000Z
 SUMMARY:Sunday Gathering
@@ -5337,7 +5313,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/205645027
 END:VEVENT
 BEGIN:VEVENT
 UID:205744415@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271115T150000Z
 DTEND:20271115T160000Z
 SUMMARY:Altar
@@ -5348,7 +5324,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/205744415
 END:VEVENT
 BEGIN:VEVENT
 UID:222228649@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271118T023000Z
 DTEND:20271118T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5360,7 +5336,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228649
 END:VEVENT
 BEGIN:VEVENT
 UID:244647196@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271118T143000Z
 DTEND:20271118T153000Z
 SUMMARY:Altar
@@ -5371,7 +5347,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647196
 END:VEVENT
 BEGIN:VEVENT
 UID:222226232@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271119T023000Z
 DTEND:20271119T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5384,7 +5360,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226232
 END:VEVENT
 BEGIN:VEVENT
 UID:206264798@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271121T173000Z
 DTEND:20271121T193000Z
 SUMMARY:Sunday Gathering
@@ -5397,7 +5373,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/206264798
 END:VEVENT
 BEGIN:VEVENT
 UID:206343306@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271122T150000Z
 DTEND:20271122T160000Z
 SUMMARY:Altar
@@ -5408,7 +5384,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/206343306
 END:VEVENT
 BEGIN:VEVENT
 UID:222225959@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271125T023000Z
 DTEND:20271125T043000Z
 SUMMARY:Español - ALTAR
@@ -5420,7 +5396,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222225959
 END:VEVENT
 BEGIN:VEVENT
 UID:222228650@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271125T023000Z
 DTEND:20271125T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5432,7 +5408,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228650
 END:VEVENT
 BEGIN:VEVENT
 UID:244647197@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271125T143000Z
 DTEND:20271125T153000Z
 SUMMARY:Altar
@@ -5443,7 +5419,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647197
 END:VEVENT
 BEGIN:VEVENT
 UID:222226233@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271126T023000Z
 DTEND:20271126T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5456,7 +5432,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226233
 END:VEVENT
 BEGIN:VEVENT
 UID:206715050@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271128T173000Z
 DTEND:20271128T193000Z
 SUMMARY:Sunday Gathering
@@ -5469,7 +5445,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/206715050
 END:VEVENT
 BEGIN:VEVENT
 UID:206772399@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271129T150000Z
 DTEND:20271129T160000Z
 SUMMARY:Altar
@@ -5480,7 +5456,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/206772399
 END:VEVENT
 BEGIN:VEVENT
 UID:222228651@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271202T023000Z
 DTEND:20271202T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5492,7 +5468,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228651
 END:VEVENT
 BEGIN:VEVENT
 UID:244647198@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271202T143000Z
 DTEND:20271202T153000Z
 SUMMARY:Altar
@@ -5503,7 +5479,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647198
 END:VEVENT
 BEGIN:VEVENT
 UID:222226234@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271203T023000Z
 DTEND:20271203T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5516,7 +5492,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226234
 END:VEVENT
 BEGIN:VEVENT
 UID:207323222@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271205T173000Z
 DTEND:20271205T193000Z
 SUMMARY:Sunday Gathering
@@ -5529,7 +5505,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/207323222
 END:VEVENT
 BEGIN:VEVENT
 UID:207458097@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271206T150000Z
 DTEND:20271206T160000Z
 SUMMARY:Altar
@@ -5540,7 +5516,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/207458097
 END:VEVENT
 BEGIN:VEVENT
 UID:222228652@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271209T023000Z
 DTEND:20271209T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5552,7 +5528,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228652
 END:VEVENT
 BEGIN:VEVENT
 UID:244647199@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271209T143000Z
 DTEND:20271209T153000Z
 SUMMARY:Altar
@@ -5563,7 +5539,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647199
 END:VEVENT
 BEGIN:VEVENT
 UID:222226235@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271210T023000Z
 DTEND:20271210T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5576,7 +5552,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226235
 END:VEVENT
 BEGIN:VEVENT
 UID:208003034@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271212T173000Z
 DTEND:20271212T193000Z
 SUMMARY:Sunday Gathering
@@ -5589,7 +5565,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/208003034
 END:VEVENT
 BEGIN:VEVENT
 UID:208109173@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271213T150000Z
 DTEND:20271213T160000Z
 SUMMARY:Altar
@@ -5600,7 +5576,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/208109173
 END:VEVENT
 BEGIN:VEVENT
 UID:222228653@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271216T023000Z
 DTEND:20271216T043000Z
 SUMMARY:Español - Table (Nipomo/ Santa Maria)
@@ -5612,7 +5588,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222228653
 END:VEVENT
 BEGIN:VEVENT
 UID:244647200@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271216T143000Z
 DTEND:20271216T153000Z
 SUMMARY:Altar
@@ -5623,7 +5599,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/244647200
 END:VEVENT
 BEGIN:VEVENT
 UID:222226236@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271217T023000Z
 DTEND:20271217T043000Z
 SUMMARY:Español - Small Groups (Men\, Women\, Youth)
@@ -5636,7 +5612,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/222226236
 END:VEVENT
 BEGIN:VEVENT
 UID:208678735@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271219T173000Z
 DTEND:20271219T193000Z
 SUMMARY:Sunday Gathering
@@ -5649,7 +5625,7 @@ URL:https://radiantcentralcoast.churchcenter.com/calendar/event/208678735
 END:VEVENT
 BEGIN:VEVENT
 UID:208795793@radiantcentralcoast.churchcenter.com
-DTSTAMP:20261221T234718Z
+DTSTAMP:20261222T063505Z
 DTSTART:20271220T150000Z
 DTEND:20271220T160000Z
 SUMMARY:Altar
